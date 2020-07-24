@@ -12,7 +12,7 @@ A kick-off happens **at the beginning of each half** and **after a team made a g
 
 ③ 3 seconds have been passed without the ball leaving [the center circle](WCG-AI-Masters-Rules-P1).
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/kickoff.png" width="800"></img><br><b>Kick-off Formation (Ball Owner: Team A)</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/kickoff.png" width="800"></img><br><b>Kick-off Formation (Ball Owner: Team A)</b></p>
 
 <table>
   <tr>
