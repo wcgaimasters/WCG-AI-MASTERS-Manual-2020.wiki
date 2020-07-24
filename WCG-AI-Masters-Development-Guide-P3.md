@@ -7,7 +7,7 @@
 
 ### 4) Robot Control Signal
 
-In WCG AI Masters, the robots can move with two wheels attached on their sides and can kick and jump with two sliders attached on their front and bottom ([2-2 Soccer Robot Dimensions](WCG-AI-Masters-Specifications-P2#2-soccer-robot)). The wheel and slider control method ‘set_speeds()’ method can be called by the player program to request the simulation program to set the velocities to desired values. As the input to the method, **a list of 20 float values should be provided**. **Each value corresponds to velocities of two wheels and two sliders. The values for wheels are in m/s. The values for sliders can be 0~10 and it corresponds to 0~2m/s for front slider and 0~3m/s for bottom slider**
+In WCG AI Masters, the robots can move with two wheels attached on their sides and can kick and jump with two sliders attached on their front and bottom ([2-2 Soccer Robot Dimensions](WCG-AI-Masters-Specifications-P2#2-soccer-robot)). The wheel and slider control method ‘set_speeds()’ method can be called by the player program to request the simulation program to set the velocities to desired values. As the input to the method, **a list of 20 float values should be provided**. **Each value corresponds to velocities of two wheels and two sliders. The values for wheels are in m/s. The values for sliders can be 0 to 10 and it corresponds to 0~2m/s for front slider and 0~3m/s for bottom slider**
 
 <table>
   <tr>
@@ -128,9 +128,6 @@ Once the velocities are requested, the simulator program keeps the same velociti
 ② The game enters in special states such as [kick-off](WCG-AI-Masters-Rules-P5#7-kick-off), [corner kick](WCG-AI-Masters-Rules-P6#8-corner-kick), [penalty kick](WCG-AI-Masters-Rules-P7#9-penalty-kick) and [goal kick](WCG-AI-Masters-Rules-P8#10-goal-kick). In this case, the velocities of all robots are set to zero. Then, the velocities of the robot that is allowed to move in the state can be updated again when the special state begins. The velocities of remaining robots can be updated again when the special state ends.
 
 ③ The robot is [sent out](WCG-AI-Masters-Rules-P9#12-robot-send-out) from the field. In this case, that robot’s velocities are set to zero. The velocities can be updated again when the robot returns to the field.
-
-[Previous Page - Section 3 - Development Guide (3/4)](WCG-AI-Masters-Development-Guide-P3)
-***
 
 ### 5) Selecting Robot Types
 
