@@ -15,21 +15,14 @@ In WCG AI Masters, there are three roles: Goalkeeper (GK), Defender (D1 and D2),
   </tr>
   <tr>
     <td align="center"><b>Team A Role Marker</b></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_GK.png" width="50"></img></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_D1.png" width="50"> <img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_D2.png" width="50"></img></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_F1.png" width="50"> <img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red_F2.png" width="50"></img></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Team B Role Marker</b></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_GK.png" width="50"></img></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_D1.png" width="50"> <img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_D2.png" width="50"></img></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_F1.png" width="50"> <img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue_F2.png" width="50"></img></td>
-  </tr>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/markers/mark_GK.png" width="50"></img></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/markers/mark_D1.png" width="50"> <img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/markers/mark_D2.png" width="50"></img></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/markers/mark_F1.png" width="50"> <img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/markers/mark_F2.png" width="50"></img>
 </table>
 
 
 **2-2. Soccer Robot Dimensions**
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/robot_dimensions.png" width="600"></img></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/robot_dimensions.png" width="600"></img></p>
 
 Note that two small hemi-spherical supports (not wheels) are attached at the bottom of the body to prevent the robot from learning. The support’s mass is negligibly small.
 
