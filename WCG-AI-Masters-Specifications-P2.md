@@ -24,18 +24,18 @@ In WCG AI Masters, there are three roles: Goalkeeper (GK), Defender (D1 and D2),
 **2-2. Soccer Robot Dimensions**
 There are 4 types of robot shape: Box (B), Cylindrical (C), Beetle (H), and Sloped (L). These labels will be used throughout this document to mention each robot shape. **You can select the types for each position by executing 'create_world.py' in 'worlds'**
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/robot_dimensions.png" width="600"></img></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/robot_dimensions.png" width="600"></img><br><b>Robot Dimensions (Type: B)</b></p>
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/robot_dimensions_2.png" width="600"></img></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/robot_dimensions_2.png" width="600"></img><br><b>Robot Dimensions (Type: C, H, L)</b></p>
 
 Note that two small hemi-spherical supports (not wheels) are attached at the bottom of the body to prevent the robot from learning. The support’s mass is negligibly small.
 
 **2-3. Soccer Robot Behaviors**
 Although not visible, there are two wheels and two sliders inside the robot as shown in the figure below. The wheels are used for the robot movement. The two sliders are located in the front and bottom of the robot. The front slider is used for kicks. The shape of the front sliders is different as shown in the figure below, so each robot can kick the ball differently. The bottom slider is used for jumps. In the figure, the robot moves forwards, kicks the ball, and jumps.
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/robot_sliders_1.png" width="600"></img></p>
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/robot_sliders_2.png" width="600"></img></p>
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/robot_behaviors.png" width="600"></img></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/robot_sliders_1.png" width="600"></img><br><b>Soccer Robot Sliders</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/robot_sliders_2.png" width="600"></img><br><b>Front Slider (L, H, C, B)</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/robot_behaviors.png" width="600"></img><br><b>Robot Behaviors: Move, Kick, Jump</b></p>
 
 **2-4. Soccer Robot Specifications**
 
