@@ -7,7 +7,7 @@
 
 ### 4) Robot Control Signal
 
-In WCG AI Masters, the robots can move with two wheels attached on their sides and can kick and jump with two sliders attached on their front and bottom ([2-2 Soccer Robot Dimensions](WCG-AI-Masters-Specifications-P2#2-soccer-robot)). The wheel and slider control method ‘set_speeds()’ method can be called by the player program to request the simulation program to set the velocities to desired values. As the input to the method, **a list of 20 float values should be provided**. **Each value corresponds to velocities of two wheels and two sliders. The values for wheels are in m/s. The values for sliders can be 0 to 10 and it corresponds to 0~2m/s for front slider and 0~3m/s for bottom slider**
+In WCG AI Masters, the robots can move with two wheels attached on their sides and can kick and jump with two sliders attached on their front and bottom ([2-2 Soccer Robot Dimensions](WCG-AI-Masters-Specifications-P2#2-soccer-robot)). The wheel and slider control method ‘set_speeds()’ method can be called by the player program to request the simulation program to set the velocities to desired values. As the input to the method, **a list of 20 float values should be provided**. **Each value corresponds to velocities of two wheels and two sliders. The values for wheels are in m/s. The values for sliders can be 0 to 10 and it corresponds to 0m/s to 2m/s for front slider and 0m/s to 3m/s for bottom slider**
 
 <table>
   <tr>
