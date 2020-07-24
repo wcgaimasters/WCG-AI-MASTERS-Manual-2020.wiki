@@ -19,7 +19,7 @@ Open 'aiwc_sample.wbt' in 'worlds' directory of WCG AI Masters simulation. When 
 
 Fields in "rule" specify the game options (in the official matches, default values will be used):
 1. "game_time": the game duration in seconds (default: 300).
-2. "deadlock": if set to false, [Deadlock Rules](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P3) are ignored (default: true).
+2. "deadlock": if set to false, [Deadlock Rules](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P3) are ignored (default: true).
 
 Fields in "team_a" and "team_b" specify the AI Soccer players' information:
 1. "name": the team's name
@@ -34,18 +34,18 @@ Fields in "tool" specify the extra settings:
 
 ### **4. (Optional) Setting the simulation system and the learning system separately in two computers**
 
-If you wish to run the WCG AI Masters simulation in one computer and the player program in another computer, you can download [the relay scripts](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/tree/master/scripts) and follow the steps below.
+If you wish to run the WCG AI Masters simulation in one computer and the player program in another computer, you can download [the relay scripts](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/tree/master/scripts) and follow the steps below.
 
-0. Install [Python required packages](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/How-to-use-local-PC-simulation-program/#0-python-users-only-install-required-packages)
+0. Install [Python required packages](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/How-to-use-local-PC-simulation-program/#0-python-users-only-install-required-packages)
 
-1. Download [simulator_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/scripts/simulator_relay.py) to a computer where the Webots simulator will run and [player_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/scripts/player_relay.py) to another computer where the player program will run.
+1. Download [simulator_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/scripts/simulator_relay.py) to a computer where the Webots simulator will run and [player_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/scripts/player_relay.py) to another computer where the player program will run.
 
-2. In [config.json](https://github.com/wcgaimasters/wcg_ai_soccer/blob/master/config.json), change the path of one team's executable to [simulator_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/scripts/simulator_relay.py).
+2. In [config.json](https://github.com/wcgaimasters/wcg_ai_soccer/blob/master/config.json), change the path of one team's executable to [simulator_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/scripts/simulator_relay.py).
 
-3. In [simulator_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/scripts/simulator_relay.py), modify 'simulator_ip' to the IP of the computer where Webots will run and 'player_ip' to the IP of the computer where the player program will run.
+3. In [simulator_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/scripts/simulator_relay.py), modify 'simulator_ip' to the IP of the computer where Webots will run and 'player_ip' to the IP of the computer where the player program will run.
 
-4. In [player_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/scripts/player_relay.py), modify the 'executable' path to the player program and the 'datapath' to where your custom data written to 'datapath' in the player program will be saved.
+4. In [player_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/scripts/player_relay.py), modify the 'executable' path to the player program and the 'datapath' to where your custom data written to 'datapath' in the player program will be saved.
 
-5. Execute [player_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/scripts/player_relay.py)
+5. Execute [player_relay.py](https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/scripts/player_relay.py)
 
 6. Launch Webots and run the simulation.
