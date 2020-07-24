@@ -24,4 +24,4 @@ Since the control period is set to 50 ms in WCG AI Masters, the simulation progr
 Also, when the game is ended, the value for ‘f[‘reset_reason’]’ is set to ‘GAME_END’ (Table 19 Dictionary ‘f’). **When ‘GAME_END’ is met, the program can save any data recorded throughout the game.** The skeleton program simply makes an empty text file.
 
 ***
-[Next Page - Section 3 - Development Guide (2/4)](WCG-AI-Masters-Development-Guide-P2)
+[Next Page - Section 3 - Development Guide (2/3)](WCG-AI-Masters-Development-Guide-P2)
