@@ -14,6 +14,10 @@ For simplicity, WCG AI Masters has foul rules only in the penalty area and they 
 
 **The team attacking the goal near the penalty area (i.e. team on right in left penalty area) can only have two robots inside that penalty area at the same time when the ball is located inside that penalty area.** If three or more robots are in that penalty area, the game will proceed to [a goal kick](WCG-AI-Masters-Rules-P8#10-goal-kick). The defense team will get the ball ownership.
 
+**5-3. Penalty Area Time Limit**
+
+**Robots can only be in the opponent's penalty area for 1 second. If it stays in the area for more than 1 second, the robot returns to its default position. And GK can only stay for 1 second outside the penalty area. If it stays out of the area for more than 1 second, the GK returns to its default position.
+
 ### 6) Ball Out
 
 Sometimes, the soccer ball can leave the soccer field through [sides of the goals](WCG-AI-Masters-Rules-P1). When the ball leaves the soccer field, the game will proceed to either [a goal kick](WCG-AI-Masters-Rules-P8#10-goal-kick) or [a corner kick](WCG-AI-Masters-Rules-P6#8-corner-kick). The ball ownership in the corner kick or the goal kick is determined as follows:
