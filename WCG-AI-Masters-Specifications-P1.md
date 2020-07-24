@@ -6,7 +6,7 @@
 <p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/field.png" width="600"></img><br><b>Field</b></p>
 
 **1-2. Field Dimensions**
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/field_dimensions.png" width="600"></img></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/field_dimensions.png" width="600"></img><br><b>Field Dimensions</b></p>
 
 **1-3. Virtual Walls and Ceilings**
 
