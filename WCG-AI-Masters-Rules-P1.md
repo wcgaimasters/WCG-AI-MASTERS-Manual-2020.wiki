@@ -5,11 +5,11 @@
 
 **Throughout this section, some coordinates and orientation values will be provided for the robot and ball positions and orientations.** All of their positions are stated in meters in Cartesian coordinate system. Their orientations are stated in radians in a way that it is zero when facing the right-hand-side and rotates counter-clockwise.
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/coordinate_system.png" width="600"></img><br><b>WCG AI Masters Coordinate System</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/coordinate_system.png" width="600"></img><br><b>WCG AI Masters Coordinate System</b></p>
 
 The image below defines the regions of the WCG AI Masters field. **These region names will be used throughout the rest of this section.**
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/field_regions.png" width="600"></img><br><b>Field Region Names</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/field_regions.png" width="600"></img><br><b>Field Region Names</b></p>
 
 ***
 [Next Page - Section 2 - Rules (2/9)](WCG-AI-Masters-Rules-P2)
