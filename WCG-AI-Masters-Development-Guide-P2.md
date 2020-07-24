@@ -1,12 +1,12 @@
-[Previous Page - Section 3 - Development Guide (Python) (1/3)](WCG-AI-Masters-Development-Guide-Python-P1)
+[Previous Page - Section 3 - Development Guide (1/3)](WCG-AI-Masters-Development-Guide-P1)
 ***
 
-## Section 3 - Player Program Development Guide (Python)
+## Section 3 - Player Program Development Guide
 
 > **In WCG AI Masters, the data provided by the simulation program are pre-modified in a way that you do not need to consider whether you are Team A or Team B. All coordinates and images are rotated by π and the robot marker colors are swapped to make your team Red and located on the left side of the field. You can always assume that your team is Red and located on the left side whether you are Team A or Team B, or whether it is first half or second half.**
 
 ### 3) Data Provided by the Simulation Program
-In WCG AI Masters, two different dictionaries are sent from the simulation program to provide information of the game. The keys are shown in Table 18 Dictionary ‘info’ and Table 19 Dictionary ‘f’. You can check ‘general_check-variables.py’ and ‘general_image-fetch.py’ to see how these data are accessible in the player program. You can check [general_check-variables.py](https://github.com/wcgaimasters/examples/blob/master/general_check-variables_py/general_check-variables.py) and [general_image-fetch.py](https://github.com/wcgaimasters/examples/blob/master/general_image-fetch_py/general_image-fetch.py) to see how these data are accessible in the player program.
+In WCG AI Masters, two different dictionaries are sent from the simulation program to provide information of the game. The keys are shown in Table 18 Dictionary ‘info’ and Table 19 Dictionary ‘received_frame’. You can check ‘general_check-variables.py’ and ‘general_image-fetch.py’ to see how these data are accessible in the player program. You can check [general_check-variables.py](https://github.com/wcgaimasters/examples/blob/master/general_check-variables_py/general_check-variables.py) and [general_image-fetch.py](https://github.com/wcgaimasters/examples/blob/master/general_image-fetch_py/general_image-fetch.py) to see how these data are accessible in the player program.
 
 **3-1. Basic Information Dictionary ‘info’**
 
@@ -113,13 +113,13 @@ The first dictionary is ‘info’ dictionary that contains basic information ab
   </tr>
 </table>
 
-**3-2. Frame Dictionary ‘f’**
+**3-2. Frame Dictionary ‘received_frame’**
 
-The second dictionary is ‘f’ dictionary that contains each game frame’s information. **The information held in this dictionary are the values that change throughout the game such as the robot and ball coordinates. Therefore, new ‘f’ is introduced as the input data structure whenever ‘on_event()’ is called (i.e. f[‘coordinates’][0][0][0] contains your team’s GK robot’s x-position).**
+The second dictionary is ‘received_frame’ dictionary that contains each game frame’s information. **The information held in this dictionary are the values that change throughout the game such as the robot and ball coordinates. Therefore, new ‘received_frame’ is introduced as the input data structure whenever ‘update()’ is called (i.e. received_frame[‘coordinates’][0][0][0] contains your team’s GK robot’s x-position).**
 
 <table>
   <tr>
-    <td align="center" colspan="3"><b>Information Stored in Dictionary 'f'</b></td>
+    <td align="center" colspan="3"><b>Information Stored in Dictionary 'received_frame'</b></td>
   </tr>
   <tr>
     <td align="center"><b>Member Variable</b></td>
@@ -141,15 +141,15 @@ The second dictionary is ‘f’ dictionary that contains each game frame’s in
     <td>int (enumeration)</td>
     <td>Reason for the game pause before current frame<br>The value can be one of following enumerations:
 <br>0. NONE – No pause happened.
-<br>1. GAME_START – Game just began and the game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">a kick-off</a>.
-<br>2. SCORE_MYTEAM – Your team scored and the game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">a kick-off</a>.
-<br>3. SCORE_OPPONENT – Opponent’s team scored and the game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">a kick-off</a>.
+<br>1. GAME_START – Game just began and the game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">a kick-off</a>.
+<br>2. SCORE_MYTEAM – Your team scored and the game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">a kick-off</a>.
+<br>3. SCORE_OPPONENT – Opponent’s team scored and the game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">a kick-off</a>.
 <br>4. GAME_END – Game just ended.
-<br>5. DEADLOCK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P9#11-ball-relocation">A ball relocation</a> happened.
-<br>6. GOALKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P8#10-goal-kick">a goal kick</a>.
-<br>7. CORNERKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P6#8-corner-kick">a corner kick</a>.
-<br>8. PENALTYKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P7#9-penalty-kick">a penalty kick</a>.
-<br>9. HALFTIME – Second half just began and game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">a kick-off</a>. 
+<br>5. DEADLOCK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P9#11-ball-relocation">A ball relocation</a> happened.
+<br>6. GOALKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P8#10-goal-kick">a goal kick</a>.
+<br>7. CORNERKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P6#8-corner-kick">a corner kick</a>.
+<br>8. PENALTYKICK – Game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P7#9-penalty-kick">a penalty kick</a>.
+<br>9. HALFTIME – Second half just began and game is going into <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">a kick-off</a>. 
 <br>10. EPISODE_END – Game just ended (replaces GAME_END when ‘repeat’ is true).
 <br>※ About ‘repeat’, please refer to the online system documentation.
     </td>
@@ -159,16 +159,16 @@ The second dictionary is ‘f’ dictionary that contains each game frame’s in
     <td>int (enumeration)</td>
     <td>Current game state<br>The value can be one of following enumerations:
 <br>0. STATE_DEFAULT – Default state
-<br>1. STATE_KICKOFF – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">Kick-off</a> state
-<br>2. STATE_GOALKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P8#10-goal-kick">Goal kick</a> state
-<br>3. STATE_CORNERKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P6#8-corner-kick">Corner kick</a> state
-<br>4. STATE_PENALTYKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P7#9-penalty-kick">Penalty kick</a> state
+<br>1. STATE_KICKOFF – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">Kick-off</a> state
+<br>2. STATE_GOALKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P8#10-goal-kick">Goal kick</a> state
+<br>3. STATE_CORNERKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P6#8-corner-kick">Corner kick</a> state
+<br>4. STATE_PENALTYKICK – <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P7#9-penalty-kick">Penalty kick</a> state
     </td>
   </tr>
   <tr>
     <td align="center"><b>ball_ownership</b></td>
     <td>bool</td>
-    <td>Indicator for whether your team owns the ball (true) or not (false) in special states such as <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P8#10-goal-kick">goal kick</a><br>※ This value does not mean anything in default state.</td>
+    <td>Indicator for whether your team owns the ball (true) or not (false) in special states such as <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P8#10-goal-kick">goal kick</a><br>※ This value does not mean anything in default state.</td>
   </tr>
   <tr>
     <td align="center"><b>half_passed</b></td>
@@ -251,18 +251,28 @@ The second dictionary is ‘f’ dictionary that contains each game frame’s in
   <tr>
     <td align="center"><b>[2]</b></td>
     <td>float</td>
+    <td>z-position of the robot in m</td>
+  </tr>
+  <tr>
+    <td align="center"><b>[3]</b></td>
+    <td>float</td>
     <td>Orientation of the robot in rad
 <br><b>※ The value is not necessarily in range [-π, π]. Check the actual value and convert it to the range you wish to use.</b></td>
   </tr>
   <tr>
-    <td align="center"><b>[3]</b></td>
-    <td>bool</td>
-    <td>Indicator for whether the robot can currently move or not. Some robots cannot move in special states such as <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P8#10-goal-kick">goal kick</a>. Also, a robot cannot move when it is <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/wiki/WCG-AI-Masters-Rules-P9#12-robot-send-out">sent out</a> from the field.</td>
-  </tr>
-  <tr>
     <td align="center"><b>[4]</b></td>
     <td>bool</td>
+    <td>Indicator for whether the robot can currently move or not. Some robots cannot move in special states such as <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P5#7-kick-off">kick-off</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P6#8-corner-kick">corner kick</a>, <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P7#9-penalty-kick">penalty kick</a>, and <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P8#10-goal-kick">goal kick</a>. Also, a robot cannot move when it is <a href="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/wiki/WCG-AI-Masters-Rules-P9#12-robot-send-out">sent out</a> from the field.</td>
+  </tr>
+  <tr>
+    <td align="center"><b>[5]</b></td>
+    <td>bool</td>
     <td>Indicator for whether the robot touched the soccer ball within last time frame. This value is provided since it is hard to find whether the ball and the robot are in contact through coordinates or image.</td>
+  </tr>
+  <tr>
+    <td align="center"><b>[6]</b></td>
+    <td>bool</td>
+    <td>Indicator for whether the ball has entered a certain range in front of the robot during the last frame. This value is provided since it can be used as a basis for kick behavior.</td>
   </tr>
 </table>
 
@@ -285,13 +295,18 @@ The second dictionary is ‘f’ dictionary that contains each game frame’s in
     <td>float</td>
     <td>y-position of the soccer ball in m</td>
   </tr>
+  <tr>
+    <td align="center"><b>[2]</b></td>
+    <td>float</td>
+    <td>z-position of the soccer ball in m</td>
+  </tr>
 </table>
 
 **3-3. Image Data**
 
 In WCG AI Masters, the images sent to the players are not the raw images but a modified image containing same field status. **The image size is 640 x 480.**
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/robot_view.png" width="800"></img><br><b>WCG AI Masters with Player Views Shown</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/robot_view.png" width="800"></img><br><b>WCG AI Masters with Player Views Shown</b></p>
 
 In the figure above, the modified images sent to the player programs are shown with a game frame (a full-game sample can be seen [here](https://youtu.be/wYn5Bgq-6go)). **The green field is replaced with a black field, the soccer ball is replaced with an orange ball, and the robot role markers are replaced with special markers.** The image on upper-left corner is sent to Team A and the image on upper-right corner is sent to Team B. Note that Team B’s image is rotated by π and the team colors are swapped.
 
@@ -303,8 +318,8 @@ In the figure above, the modified images sent to the player programs are shown w
   </tr>
   <tr>
     <td align="center"><b>Team Marker</b></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/red.png" width="80"></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/blue.png" width="80"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/markers/red.png" width="80"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/markers/blue.png" width="80"></td>
   </tr>
 </table>
 
@@ -319,11 +334,11 @@ In the figure above, the modified images sent to the player programs are shown w
   </tr>
   <tr>
     <td align="center"><b>Role Marker</b></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/GK.png" width="80"></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/D1.png" width="80"></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/D2.png" width="80"></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/F1.png" width="80"></td>
-    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/F2.png" width="80"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/markers/GK.png" width="80"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/markers/D1.png" width="80"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/markers/D2.png" width="80"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/markers/F1.png" width="80"></td>
+    <td align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/markers/F2.png" width="80"></td>
   </tr>
   <tr>
     <td align="center"><b>Hamming Code</b></td>
@@ -343,7 +358,7 @@ In the figure above, the modified images sent to the player programs are shown w
   </tr>
 </table>
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/markers/marker_construction.png" width="400"></img><br><b>Marker Construction</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/markers/marker_construction.png" width="400"></img><br><b>Marker Construction</b></p>
 
 As can be seen in the table above, the player view marker is an additive color mixture of a red-colored or blue-colored team marker and a green-colored role marker. **Thus, by putting a mask on each of RGB channels, the player view marker can be separated back to a team marker and a role marker.**
 
@@ -354,4 +369,4 @@ From the green-colored role marker, you can identify which robot it is. 9-bit Ha
 **In WCG AI Masters, image frames are sent in fragments in order to save the communication bandwidth. To use images, please check ‘update()’ implementation in [general_image-fetch.py](https://github.com/wcgaimasters/examples/blob/master/general_image-fetch_py/general_image-fetch.py) example to adopt the recombination method.**
 
 ***
-[Next Page - Section 3 - Development Guide (Python) (3/3)](WCG-AI-Masters-Development-Guide-Python-P3)
+[Next Page - Section 3 - Development Guide (3/3)](WCG-AI-Masters-Development-Guide-P3)
