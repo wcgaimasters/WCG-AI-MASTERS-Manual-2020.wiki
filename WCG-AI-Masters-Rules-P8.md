@@ -10,7 +10,7 @@ A goal kick can happen after either [a deadlock in penalty area](WCG-AI-Masters-
 
 ② 3 seconds have been passed without the ball touched by the robot.
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/goalkick.png" width="800"></img><br><b>Goal Kick Formation (Ball Owner: Team A)</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/goalkick.png" width="800"></img><br><b>Goal Kick Formation (Ball Owner: Team A)</b></p>
 
 <table>
   <tr>
