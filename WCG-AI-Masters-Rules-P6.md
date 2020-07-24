@@ -16,7 +16,7 @@ A corner kick can happen after either [a deadlock in corner area](WCG-AI-Masters
 
 If the corner of interest is located closer to the ball owner team’s goal, a defensive corner kick formation is used.
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/corner_defense_1.png" width="800"></img><br><b>Corner Kick by Defense Formation 1 (Ball Owner: Team A)</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/corner_defense_1.png" width="800"></img><br><b>Corner Kick by Defense Formation 1 (Ball Owner: Team A)</b></p>
 
 <table>
   <tr>
@@ -68,7 +68,7 @@ If the corner of interest is located closer to the ball owner team’s goal, a d
   <tr>
 </table>
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/corner_defense_2.png" width="800"></img><br><b>Corner Kick by Defense Formation 2 (Ball Owner: Team A)</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/corner_defense_2.png" width="800"></img><br><b>Corner Kick by Defense Formation 2 (Ball Owner: Team A)</b></p>
 
 <table>
   <tr>
@@ -126,7 +126,7 @@ If the corner of interest is located closer to the ball owner team’s goal, a d
 
 If the corner of interest is located farther from the ball owner team’s goal, an offensive corner kick formation is used.
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/corner_offense_1.png" width="800"></img><br><b>Corner Kick by Offense Formation 1 (Ball Owner: Team A)</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/corner_offense_1.png" width="800"></img><br><b>Corner Kick by Offense Formation 1 (Ball Owner: Team A)</b></p>
 
 <table>
   <tr>
@@ -178,7 +178,7 @@ If the corner of interest is located farther from the ball owner team’s goal, 
   <tr>
 </table>
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/corner_offense_2.png" width="800"></img><br><b>Corner Kick by Offense Formation 2 (Ball Owner: Team A)</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/corner_offense_2.png" width="800"></img><br><b>Corner Kick by Offense Formation 2 (Ball Owner: Team A)</b></p>
 
 <table>
   <tr>
