@@ -1,4 +1,4 @@
-[Previous Page - Section 3 - Development Guide (2/3)](WCG-AI-Masters-Development-Guide-P2)
+[Previous Page - Section 3 - Development Guide (2/4)](WCG-AI-Masters-Development-Guide-P2)
 ***
 
 ## Section 3 - Player Program Development Guide
@@ -130,6 +130,4 @@ Once the velocities are requested, the simulator program keeps the same velociti
 ③ The robot is [sent out](WCG-AI-Masters-Rules-P9#12-robot-send-out) from the field. In this case, that robot’s velocities are set to zero. The velocities can be updated again when the robot returns to the field.
 
 ***
-**END OF DOCUMENT**
-
-[Return to WCG AI Masters - Main Page](WCG-AI-Masters-Main)
+[Next Page - Section 3 - Development Guide (4/4)](WCG-AI-Masters-Development-Guide-P4)
