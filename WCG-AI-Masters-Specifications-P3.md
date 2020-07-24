@@ -4,7 +4,7 @@
 ## Section 1 - SPECIFICATIONS
 ### 3. Soccer Ball
 **3-1. Soccer Ball Dimensions**
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/ball_dimensions.png" width="300"></img></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/ball_dimensions.png" width="300"></img><br><b>Soccer Ball</b></p>
 
 The soccer ball is a simple sphere with diameter of 12.0 cm and mass of 18.4 g.
 
