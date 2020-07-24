@@ -16,7 +16,7 @@ For simplicity, WCG AI Masters has foul rules only in the penalty area and they 
 
 **5-3. Penalty Area Time Limit**
 
-**Robots can only be in the opponent's penalty area for 1 second. If it stays in the area for more than 1 second, the robot returns to its default position. And GK can only stay for 1 second outside the penalty area. If it stays out of the area for more than 1 second, the GK returns to its default position.
+**Robots can only be in the opponent's penalty area for 1 second.** If it stays in the area for more than 1 second, the robot returns to its default position. **And GK can only stay for 1 second outside the penalty area.** If it stays out of the area for more than 1 second, the GK returns to its default position.
 
 ### 6) Ball Out
 
