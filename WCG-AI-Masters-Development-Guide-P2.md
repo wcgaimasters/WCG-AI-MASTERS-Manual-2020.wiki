@@ -1,4 +1,4 @@
-[Previous Page - Section 3 - Development Guide (1/4)](WCG-AI-Masters-Development-Guide-P1)
+[Previous Page - Section 3 - Development Guide (1/3)](WCG-AI-Masters-Development-Guide-P1)
 ***
 
 ## Section 3 - Player Program Development Guide
@@ -369,4 +369,4 @@ From the green-colored role marker, you can identify which robot it is. 9-bit Ha
 **In WCG AI Masters, image frames are sent in fragments in order to save the communication bandwidth. To use images, please check ‘update()’ implementation in [general_image-fetch.py](https://github.com/wcgaimasters/examples/blob/master/general_image-fetch_py/general_image-fetch.py) example to adopt the recombination method.**
 
 ***
-[Next Page - Section 3 - Development Guide (3/4)](WCG-AI-Masters-Development-Guide-P3)
+[Next Page - Section 3 - Development Guide (3/3)](WCG-AI-Masters-Development-Guide-P3)
