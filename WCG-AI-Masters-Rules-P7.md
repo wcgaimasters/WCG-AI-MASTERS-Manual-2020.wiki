@@ -10,7 +10,7 @@ A penalty kick can happen after either [a deadlock in penalty area](WCG-AI-Maste
 
 ② 3 seconds have been passed without the ball touched by the robot.
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual/blob/master/images/penaltykick.png" width="800"></img><br><b>Penalty Kick Formation (Ball Owner: Team A)</b></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/penaltykick.png" width="800"></img><br><b>Penalty Kick Formation (Ball Owner: Team A)</b></p>
 
 <table>
   <tr>
