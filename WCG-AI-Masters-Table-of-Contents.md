@@ -23,5 +23,6 @@
    - [Virtual Methods](WCG-AI-Masters-Development-Guide-Python-P1#2-virtual-methods)
    - [Data Provided by the Simulation Program](WCG-AI-Masters-Development-Guide-Python-P2#3-data-provided-by-the-simulation-program)
    - [Robot Control Signal](WCG-AI-Masters-Development-Guide-Python-P3#4-robot-control-signal)
+   - [Selecting Robot Types](WCG-AI-Masters-Development-Guide-Python-P3#5-selecting-robot-types)
 ***
 [Next Page: Section 1 - Specifications](WCG-AI-Masters-Specifications-P1)
