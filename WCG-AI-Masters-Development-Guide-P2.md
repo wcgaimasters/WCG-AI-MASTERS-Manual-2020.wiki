@@ -6,7 +6,7 @@
 > **In WCG AI Masters, the data provided by the simulation program are pre-modified in a way that you do not need to consider whether you are Team A or Team B. All coordinates and images are rotated by π and the robot marker colors are swapped to make your team Red and located on the left side of the field. You can always assume that your team is Red and located on the left side whether you are Team A or Team B, or whether it is first half or second half.**
 
 ### 3) Data Provided by the Simulation Program
-In WCG AI Masters, two different dictionaries are sent from the simulation program to provide information of the game. The keys are shown in Table 18 Dictionary ‘info’ and Table 19 Dictionary ‘received_frame’. You can check ‘general_check-variables.py’ and ‘general_image-fetch.py’ to see how these data are accessible in the player program. You can check [general_check-variables.py](https://github.com/wcgaimasters/examples/blob/master/general_check-variables_py/general_check-variables.py) and [general_image-fetch.py](https://github.com/wcgaimasters/examples/blob/master/general_image-fetch_py/general_image-fetch.py) to see how these data are accessible in the player program.
+In WCG AI Masters, two different dictionaries are sent from the simulation program to provide information of the game. The keys are shown in Table 18 Dictionary ‘info’ and Table 19 Dictionary ‘received_frame’. You can check ‘general_check-variables.py’ and ‘general_image-fetch.py’ to see how these data are accessible in the player program. You can check [general_check-variables.py](https://github.com/wcgaimasters/wcg_ai_soccer_2020/blob/master/examples/general_check-variables_py/general_check-variables.py) and [general_image-fetch.py](https://github.com/wcgaimasters/wcg_ai_soccer_2020/blob/master/examples/general_image-fetch_py/general_image-fetch.py) to see how these data are accessible in the player program.
 
 **3-1. Basic Information Dictionary ‘info’**
 
@@ -366,7 +366,7 @@ From the ∏–shaped team marker, you can determine whether the robot is your r
 
 From the green-colored role marker, you can identify which robot it is. 9-bit Hamming code schema was used to generate the five distinguishable patterns. For example, the binary Hamming code for F2 robot is ‘110110101’. The square role marker is sliced into 9 small squares. From the highest bit to the lowest bit, the bits are assigned to the small squares located on upper row’s left to right, middle row’s left to right, and lower row’s left to right. Each small square is colored green if the corresponding bit is 1 and colored black if the corresponding bit is 0.
 
-**In WCG AI Masters, image frames are sent in fragments in order to save the communication bandwidth. To use images, please check ‘update()’ implementation in [general_image-fetch.py](https://github.com/wcgaimasters/examples/blob/master/general_image-fetch_py/general_image-fetch.py) example to adopt the recombination method.**
+**In WCG AI Masters, image frames are sent in fragments in order to save the communication bandwidth. To use images, please check ‘update()’ implementation in [general_image-fetch.py](https://github.com/wcgaimasters/wcg_ai_soccer_2020/blob/master/examples/general_image-fetch_py/general_image-fetch.py) example to adopt the recombination method.**
 
 ***
 [Next Page - Section 3 - Development Guide (3/3)](WCG-AI-Masters-Development-Guide-P3)
