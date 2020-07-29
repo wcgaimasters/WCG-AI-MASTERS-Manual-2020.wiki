@@ -22,7 +22,7 @@ In WCG AI Masters, there are three roles: Goalkeeper (GK), Defender (D1 and D2),
 
 
 **2-2. Soccer Robot Dimensions**
-There are 4 types of robot shape: Box (B), Cylindrical (C), Beetle (H), and Sloped (L). These labels will be used throughout this document to mention each robot shape. **You can select the types for each position by executing 'create_world.py' in 'worlds'**
+There are 4 types of robot shape: Box (B), Cylindrical (C), Beetle (H), and Sloped (L). These labels will be used throughout this document to mention each robot shape. **You can select the types for each position by executing 'create_world.py' in 'worlds'** Details will be explained later in [5) Selecting Robot Types](WCG-AI-Masters-Development-Guide-P3#5selecting-robot-types).
 
 <p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-Manual-2020/blob/master/images/robot_dimensions.png" width="600"></img><br><b>Robot Dimensions (Type: B)</b></p>
 
